@@ -31,8 +31,6 @@ This repository contains data analysis and insights derived from Emirates airlin
 - Run the notebook cells sequentially to reproduce the analysis and visualizations.
 - Use the cleaned datasets for further analytics or BI reporting.
 
-## License
-This project is licensed under the MIT License.
 
 ## Author
 - Raj Kumar Sunar
