@@ -35,7 +35,8 @@ This repository contains data analysis and insights derived from Emirates airlin
 This project is licensed under the MIT License.
 
 ## Author
-- [Your Name]
+- Raj Kumar Sunar
+
 
 ---
 Feel free to contribute or raise issues for improvements!
